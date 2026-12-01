@@ -5,7 +5,7 @@ Généré depuis le journal des requêtes du serveur et les registres ; rien n'e
 
 ## 2026-12-01
 
-- **compte partagé (dataroom-bearer)** : 2 recherche(s), 4 page(s) lue(s).
+- **compte partagé (dataroom-bearer)** : 4 recherche(s), 4 page(s) lue(s).
 
 ## 2026-11-21
 
