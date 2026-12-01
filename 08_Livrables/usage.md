@@ -1,12 +1,12 @@
 # Usage de la dataroom — membre par membre
 
-Relevé le 24/11/2026 23:36 depuis le journal des requêtes du serveur et les registres. 1743 appel(s) en tout. Une identité partagée (`dataroom-bearer`) ne désigne personne : c'est le token commun, utilisé avant les tokens personnels.
+Relevé le 01/12/2026 13:39 depuis le journal des requêtes du serveur et les registres. 1749 appel(s) en tout. Une identité partagée (`dataroom-bearer`) ne désigne personne : c'est le token commun, utilisé avant les tokens personnels.
 
 | Membre | Appels | Recherches | Pages lues | Écritures | Relectures | Chiffres ajoutés | Lignes relues | Jours actifs | Premier | Dernier |
 |---|---|---|---|---|---|---|---|---|---|---|
 | `api-lecture` (partagé) | 0 | 0 | 0 | 0 | 0 | 100 | 0 | 0 | — | — |
 | benjamin | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 2026-10-07 | 2026-10-07 |
-| `dataroom-bearer` (partagé) | 1694 | 330 | 239 | 1114 | 0 | 902 | 0 | 17 | 2026-09-22 | 2026-11-21 |
+| `dataroom-bearer` (partagé) | 1700 | 332 | 243 | 1114 | 0 | 902 | 0 | 18 | 2026-09-22 | 2026-12-01 |
 | ethan | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 2 | 2026-10-06 | 2026-10-07 |
 | kevin | 6 | 5 | 0 | 0 | 0 | 0 | 0 | 1 | 2026-10-07 | 2026-10-07 |
 | membre5 | 7 | 7 | 0 | 0 | 0 | 0 | 0 | 1 | 2026-10-07 | 2026-10-07 |
@@ -20,8 +20,8 @@ Relevé le 24/11/2026 23:36 depuis le journal des requêtes du serveur et les re
 | Outil | Appels |
 |---|---|
 | `register_figure` | 767 |
-| `read_page` | 235 |
-| `search_dataroom` | 132 |
+| `read_page` | 239 |
+| `search_dataroom` | 134 |
 | `submit_document` | 115 |
 | `submit_url` | 110 |
 | `register_deal` | 61 |
